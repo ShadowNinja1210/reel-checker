@@ -1,0 +1,6 @@
+mcp>=2.3,<3
+pillow>=10.1
+faster-whisper>=1.0
+av
+numpy
+pystray

@@ -1,0 +1,13 @@
+# local settings and secrets
+server/settings.json
+oauth.json
+.env
+
+# environments and caches
+venv/
+__pycache__/
+.pytest_cache/
+
+# captured reels and logs
+reel-watcher-data/
+*.log

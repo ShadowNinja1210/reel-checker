@@ -1,0 +1,12 @@
+{
+  "whisper_model": "small",
+  "whisper_device": "auto",
+  "chrome_autostart": true,
+  "chrome_profile_directory": "",
+  "remote_access": {
+    "enabled": false,
+    "port": 8766,
+    "token": "",
+    "public_url": ""
+  }
+}

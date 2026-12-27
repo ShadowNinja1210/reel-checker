@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Reel Watcher (local)",
+  "version": "0.4.6",
+  "description": "Watches Instagram reels you send it from Claude (or capture with the toolbar icon) and passes frames, caption and audio only to a server on your own machine.",
+  "permissions": ["activeTab", "scripting", "alarms"],
+  "host_permissions": ["https://www.instagram.com/*", "http://127.0.0.1:8765/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Capture this reel" }
+}
